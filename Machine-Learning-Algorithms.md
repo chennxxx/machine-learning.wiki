@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/110512695/187074743-098fb6fe-34e0-4b70-9516-dd519dea2cc5.png)
+
 # supervise learning
 - classification
 - regression
