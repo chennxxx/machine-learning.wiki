@@ -19,6 +19,9 @@ how many training examples
 
 # Linear Regression with One Variable
 
+# Cost Function
+
+
 
 
 
